@@ -1,0 +1,46 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #121212;
+  color: #eee;
+  margin: 0;
+  padding: 2rem;
+}
+
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#track-list {
+  list-style: none;
+  padding: 0;
+}
+
+#track-list li {
+  padding: 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#track-list li:hover {
+  background: #1f1f1f;
+}
+
+.player {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #1a1a1a;
+  border-radius: 10px;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: #eee;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+#seek-bar {
+  width: 100%;
+}
